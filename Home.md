@@ -1,8 +1,8 @@
 | Description | Max Score | 23/06 | 24/06 | 25/06 |
 |-|:-------------:|:-------------:|:-------------:|:-------------:|
-| 1.  	User registration and phone number assignment | 10 | x|O|
-| 2.  	Changer user information | 10 | x|O|
-| 3.  	Recover password | 10 | x|x|
+| 1.  	User registration and phone number assignment | 10 | x|O|O|
+| 2.  	Changer user information | 10 | x|O|O|
+| 3.  	Recover password | 10 | x|x|-|
 | 4.  	Receive call from initial power on | 10 | O|O|
 | 5.  	Receive call with phone locked and blank screen| 10 | x|O|
 | 6.  	Receive call with another app in foreground | 10 | x|O|
