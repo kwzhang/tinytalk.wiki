@@ -2,18 +2,18 @@
 |-|:-------------:|:-------------:|:-------------:|:-------------:|
 | 1.  	User registration and phone number assignment | 10 | x|O|O|
 | 2.  	Changer user information | 10 | x|O|O|
-| 3.  	Recover password | 10 | x|x|-|
-| 4.  	Receive call from initial power on | 10 | O|O|
+| 3.  	Recover password | 10 | x|x|O|
+| 4.  	Receive call from initial power on | 10 | O|O|X| 
 | 5.  	Receive call with phone locked and blank screen| 10 | x|O|
 | 6.  	Receive call with another app in foreground | 10 | x|O|
 | 7.  	Receive call after pressing back button on app | 10 | x|O|
-| 8.  	Remote ring/busy signal from earpiece, speakerphone and Bluetooth mode | 10 | x|x|
-| 9.  	Send and receive texts and notify user of new texts | 10 | x|x|
+| 8.  	Remote ring/busy signal from earpiece, speakerphone and Bluetooth mode | 10 | x|x|O|
+| 9.  	Send and receive texts and notify user of new texts | 10 | x|x|O|
 | 10.  Accept, reject call and lost connection detection | 10 | x|x|
-| 11.  View user usage and past billing | 10 | x|x|
-| 12.  Ring and silent vibrate mode | 10 | x|x|
-| 13.  Adding and modifying user contacts | 10 | x|O|
-| 14.  Initiate call using keypad and contacts | 10 | x|O|
+| 11.  View user usage and past billing | 10 | x|x|x|
+| 12.  Ring and silent vibrate mode | 10 | x|x|x|
+| 13.  Adding and modifying user contacts | 10 | x|O|O|
+| 14.  Initiate call using keypad and contacts | 10 | x|O|O|
 | 15.  On server set prices for calls in cost per minute and text in cost per text | 10 | x|O|
 | 16.  On server view user account and billing, disable, enable and delete  user accounts | 10 | x|O|
 | 17.  Demonstrate call quality by counting for 30 seconds with one caller in Bluetooth Mode (echo cancel, clear voice) | 50 | x|x|
