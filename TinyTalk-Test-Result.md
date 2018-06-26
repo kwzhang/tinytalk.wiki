@@ -8,7 +8,7 @@
 | 6.  	Receive call with another app in foreground | 10 | x|O|O|O|
 | 7.  	Receive call after pressing back button on app | 10 | x|O|O|O|
 | 8.  	Remote ring/busy signal from earpiece, speakerphone and Bluetooth mode | 10 | x|x|x|x|
-| 9.  	Send and receive texts and notify user of new texts | 10 | x|x|O|x|
+| 9.  	Send and receive texts and notify user of new texts | 10 | x|x|x|x|
 | 10.  Accept, reject call and lost connection detection | 10 | x|x|-|O (lost 구현x)|
 | 11.  View user usage and past billing | 10 | x|x|x|x|
 | 12.  Ring and silent vibrate mode | 10 | x|x|x|x|
