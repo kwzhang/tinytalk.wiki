@@ -15,7 +15,7 @@
 | 13.  Adding and modifying user contacts | 10 | x|O|O|O|
 | 14.  Initiate call using keypad and contacts | 10 | x|x|x|x(keypad x)|
 | 15.  On server set prices for calls in cost per minute and text in cost per text | 10 | x|O|O|O|
-| 16.  On server view user account and billing, disable, enable and delete  user accounts | 10 | x|x|x|x(billing x)|
+| 16.  On server view user account and billing, disable, enable and delete  user accounts | 10 | x|x|x|O|
 | 17.  Demonstrate call quality by counting for 30 seconds with one caller in Bluetooth Mode (echo cancel, clear voice) | 50 | 
 | 18.  Conference calling setup & Conference calling with at least 4 participants and one of the callers in Bluetooth Mode (echo cancel, clear voice) | 50 | 
 | 19.  Demonstration of robustness in an adverse environment with packet loss, network jitter, and under network load (this includes voice and control data traffic). During this part of demonstration the Raspberry PI 3 Wi-Fi router will be used to emulate packet loss and jitter will be utilized. | 50 | 
